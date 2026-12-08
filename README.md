@@ -1,8 +1,10 @@
 # Sharedb-ace
 
-Needs Node 24 (the version in `.node-version`; see the [Node.js version](https://github.com/source-academy/documentation/blob/main/app/docs/developers/node-version.md) page).
+Needs Node 24 (the version in `.node-version`; see the [Node.js version](https://docs.sourceacademy.org/developer/node-version) page).
 
 ![NPM Badge](https://badge.fury.io/js/@sourceacademy%2Fsharedb-ace.svg)
+
+Documentation: <https://docs.sourceacademy.org>.
 
 This is a fork of the [original sharedb-ace repository](https://github.com/jethrokuan/sharedb-ace).
 
