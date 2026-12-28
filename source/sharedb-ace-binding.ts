@@ -350,7 +350,7 @@ class SharedbAceBinding {
   };
 
   updatePresence = (id: string, update: PresenceUpdate) => {
-    // TODO: logger and error handling
+    // TODO(source-academy/docs#138): logger and error handling
     if (update === null) {
       try {
         this.cursorManager?.removeCursor(id);
@@ -369,7 +369,7 @@ class SharedbAceBinding {
 
       if (this.connectedUsers && id in this.connectedUsers) {
         const { [id]: removedUser, ...restUsers } = this.connectedUsers;
-        // TODO: Add action here if removedUser is the original owner of the sharedb
+        // TODO(source-academy/docs#138): Add action here if removedUser is the original owner of the sharedb
         this.connectedUsers = restUsers;
       }
 
@@ -433,7 +433,7 @@ class SharedbAceBinding {
   };
 
   onLocalViewChange = () => {
-    // TODO: logger and error handling
+    // TODO(source-academy/docs#138): logger and error handling
     const viewportIndices = AceViewportUtil.getVisibleIndexRange(this.editor);
     this.localPresence?.submit({
       user: this.user,
@@ -442,7 +442,7 @@ class SharedbAceBinding {
   };
 
   onLocalCursorChange = () => {
-    // TODO: logger and error handling
+    // TODO(source-academy/docs#138): logger and error handling
     const pos = this.session.selection.getCursor();
     this.localPresence?.submit({
       user: this.user,
@@ -452,7 +452,7 @@ class SharedbAceBinding {
   };
 
   onLocalSelectionChange = () => {
-    // TODO: logger and error handling
+    // TODO(source-academy/docs#138): logger and error handling
     const ranges = this.session.selection.getAllRanges();
     this.localPresence?.submit({
       user: this.user,
@@ -468,7 +468,7 @@ class SharedbAceBinding {
   };
 
   initializeLocalPresence = () => {
-    // TODO: logger and error handling
+    // TODO(source-academy/docs#138): logger and error handling
     this.localPresence = this.usersPresence.create();
     const cursorPos = this.session.selection.getCursor();
     const ranges = this.session.selection.getAllRanges();
@@ -485,7 +485,7 @@ class SharedbAceBinding {
   };
 
   destroyPresence = () => {
-    // TODO: logger and error handling
+    // TODO(source-academy/docs#138): logger and error handling
     this.localPresence?.destroy();
     this.localPresence = undefined;
   };
